@@ -1,0 +1,18 @@
+{
+  "name": "stillhouse-data",
+  "owner": {
+    "name": "Stillhouse Data",
+    "url": "https://search.stillhousedata.com"
+  },
+  "description": "Plugins for Stillhouse Data's public SEC datasets.",
+  "plugins": [
+    {
+      "name": "adviser-search",
+      "source": "./plugins/adviser-search",
+      "description": "Search SEC/state registered investment advisers (Form ADV), private fundraising filings (Form D, Reg A, crowdfunding), adviser brochures, and the people behind them.",
+      "version": "0.1.0",
+      "homepage": "https://search.stillhousedata.com",
+      "keywords": ["sec", "form-adv", "form-d", "investment-advisers", "fundraising", "mcp"]
+    }
+  ]
+}

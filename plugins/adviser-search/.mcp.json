@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adviser-search": {
+      "type": "http",
+      "url": "https://search.stillhousedata.com/mcp"
+    }
+  }
+}

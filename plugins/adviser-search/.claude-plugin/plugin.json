@@ -1,0 +1,11 @@
+{
+  "name": "adviser-search",
+  "description": "Search SEC/state registered investment advisers (Form ADV), private fundraising filings (Form D, Reg A, crowdfunding), adviser brochures, and the people behind them — over MCP.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Stillhouse Data",
+    "url": "https://search.stillhousedata.com"
+  },
+  "homepage": "https://search.stillhousedata.com",
+  "keywords": ["sec", "form-adv", "form-d", "investment-advisers", "fundraising", "mcp"]
+}
