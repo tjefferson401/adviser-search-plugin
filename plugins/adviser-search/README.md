@@ -14,12 +14,12 @@ the endpoint is rate-limited per IP.
 ## Install
 
 ```
-/plugin marketplace add stillhousedata/adviser-search-plugin
+/plugin marketplace add tjefferson401/adviser-search-plugin
 /plugin install adviser-search@stillhouse-data
 ```
 
-(Replace `stillhousedata/adviser-search-plugin` with the GitHub repo you publish
-this to.)
+(`tjefferson401/adviser-search-plugin` is the GitHub repo; `stillhouse-data` is
+the marketplace name from `marketplace.json` — independent of the GitHub owner.)
 
 ## Tools
 
